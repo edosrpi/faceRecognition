@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Face Recognition
+Comment=Launch Security Camera
+Exec=/home/edosos/camera_project/start_camera.sh
+Icon=camera-video
+Terminal=true
+Type=Application
+Categories=Utility;
